@@ -8,6 +8,7 @@ Data Science & Big Data Technology freshman at Xiamen Huaxia College, building s
 
 [![hchengrui9-del/quota-pilot MCP server](https://glama.ai/mcp/servers/hchengrui9-del/quota-pilot/badges/score.svg)](https://glama.ai/mcp/servers/hchengrui9-del/quota-pilot)
 [![quota-pilot — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-hchengrui9-del-quota-pilot?utm_source=badge)
+[![quota-pilot Credit Manager MCP server](https://mcprush.com/badge/quota-pilot-credit-manager-mcp/card.svg)](https://mcprush.com/to/quota-pilot-credit-manager-mcp?ref=badge)
 
 - 📦 On PyPI: `uvx quota-pilot-cli mcp` · [quota-pilot-cli](https://pypi.org/project/quota-pilot-cli/)
 - 🧪 114 tests passing · Python ≥ 3.11 · MIT
